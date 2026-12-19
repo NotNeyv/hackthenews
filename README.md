@@ -12,8 +12,7 @@
 
 <h3>If you would like to test the project on your own device please follow these steps:</h3>
 <p>1. clone the repo using:</p>
-"cd (where you want to save the files)" and then:
-"git clone https://github.com/NotNeyv/hackthenews"
+"cd (where you want to save the files)" and then: "git clone https://github.com/NotNeyv/hackthenews"
 <p>2. open the folder in VS code</p>
 <p>3. Navigate to the debug consol and click on the run button.</p>
 
