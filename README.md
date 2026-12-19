@@ -1,5 +1,5 @@
 <h1 align="center"><strong>HACK CLUB NEWS</strong></h1>
-<h4 align="center">A news site for HC inspired by ([hackernews](https://news.ycombinator.com/))</h4>
+<h4 align="center">A news site for HC inspired by https://news.ycombinator.com/ (hackernews)</h4>
 <h3 align="center">-----------------</h3>
 
 <img src="image.png" alt="Hack club newws!!">
@@ -11,8 +11,7 @@
 <p>Many more tiny features I didn't mention</p>
 
 <h3>If you would like to test the project on your own device please follow these steps:</h3>
-<p>1. clone the repo using:</p>
-"cd (where you want to save the files)" and then: "git clone https://github.com/NotNeyv/hackthenews"
+<p>1. clone the repo using:</p>   "cd (where you want to save the files)" and then: "git clone https://github.com/NotNeyv/hackthenews"
 <p>2. open the folder in VS code</p>
 <p>3. Navigate to the debug consol and click on the run button.</p>
 
